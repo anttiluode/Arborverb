@@ -1,5 +1,10 @@
 # ArborVerb
 
+![pic](pic.png)
+
+The 'fits itself to a room' is perhaps exaggarated. Depends on settings. Also you want less cells to make it 
+work live. With lots of cells it chokes. 
+
 **A grown waveguide mesh that fits itself to a room, using an exact gradient obtained by running the same medium backwards.**
 
 VST3 / Standalone. C++17 + JUCE. No PyTorch, no autograd, no matrix library, no neural network.
